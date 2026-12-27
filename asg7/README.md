@@ -1,4 +1,4 @@
-# Quizzle — Assignment 7
+# Quizzle
 
 Use JDK 25 and Maven. Open the folder containing pom.xml in IntelliJ and set
 the project SDK to 25. Run edu.psu.ist.quizzle.Main with this folder as the
